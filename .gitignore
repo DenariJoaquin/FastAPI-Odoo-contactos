@@ -1,0 +1,18 @@
+# Entorno virtual
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs y bases de datos
+*.log
+*.sqlite3
+
+# Configuración local
+.env
+.vscode/
+
+# Odoo (si lo tenés en el mismo repo)
+odoo/
+addons/
